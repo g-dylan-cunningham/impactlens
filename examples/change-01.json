@@ -1,0 +1,9 @@
+{
+  "id": "change-01",
+  "description": "Modify cart service price calculation logic",
+  "filesChanged": [
+    "services/cart/src/price.js",
+    "services/cart/src/index.js"
+  ],
+  "changeType": "code"
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["meta", "change", "impact", "confidence"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["runId", "timestamp", "corpus", "analyzerVersion"],
+      "properties": {
+        "runId": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "corpus": { "type": "string" },
+        "analyzerVersion": { "type": "string" }
+      }
+    },
+    "change": {
+      "type": "object",
+      "required": ["id", "filesChanged"],
+      "properties": {
+        "id": { "type": "string" },
+        "description": { "type": "string" },
+        "filesChanged": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "changeType": {
+          "type": "string",
+          "enum": ["code", "config", "dependency", "docs", "schema", "unknown"]
+        }
+      }
+    },
+    "impact": {
+      "type": "object",
+      "required": ["directServices", "transitiveServices"],
+      "properties": {
+        "directServices": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "transitiveServices": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "severity", "statement"],
+        "properties": {
+          "type": { "type": "string" },
+          "severity": {
+            "type": "string",
+            "enum": ["low", "medium", "high", "critical"]
+          },
+          "statement": { "type": "string" },
+          "evidenceIds": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action"],
+        "properties": {
+          "action": { "type": "string" },
+          "rationale": { "type": "string" },
+          "evidenceIds": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "path"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "type": "string" },
+          "path": { "type": "string" },
+          "excerpt": { "type": "string" }
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "required": ["overall"],
+      "properties": {
+        "overall": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        },
+        "reasons": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "limits": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

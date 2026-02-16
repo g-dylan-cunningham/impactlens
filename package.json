@@ -1,0 +1,16 @@
+{
+  "name": "impactlens",
+  "version": "1.0.0",
+  "description": "using intelligence to quantify potential impact before change completion",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "analyze": "node src/analyze.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ajv": "^8.18.0"
+  }
+}
