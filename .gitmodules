@@ -1,24 +1,3 @@
-[submodule "corpus/sock-shop"]
-	path = corpus/sock-shop
-	url = https://github.com/microservices-demo/microservices-demo.git
-[submodule "corpus/user"]
-	path = corpus/user
-	url = https://github.com/microservices-demo/user.git
-[submodule "corpus/front-end"]
-	path = corpus/front-end
-	url = https://github.com/microservices-demo/front-end.git
-[submodule "corpus/orders"]
-	path = corpus/orders
-	url = https://github.com/microservices-demo/orders.git
-[submodule "corpus/payment"]
-	path = corpus/payment
-	url = https://github.com/microservices-demo/payment.git
-[submodule "corpus/carts"]
-	path = corpus/carts
-	url = https://github.com/microservices-demo/carts.git
 [submodule "queue-master"]
 	path = queue-master
 	url = https://github.com/microservices-demo/queue-master.git
-[submodule "corpus/shipping"]
-	path = corpus/shipping
-	url = https://github.com/microservices-demo/shipping.git
